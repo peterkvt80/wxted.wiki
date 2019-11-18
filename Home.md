@@ -1,4 +1,4 @@
-#Welcome to the wxTED wiki!
+# Welcome to the wxTED wiki!
 
 wxTED is a teletext editor. wx stands for wxWidgets which the GUI is based on. TED stands for Teletext Editor.
 
