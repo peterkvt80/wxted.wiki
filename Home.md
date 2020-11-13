@@ -9,3 +9,14 @@ wxTED runs on Windows. In theory it could be compiled for Mac or Linux but I hav
 The first thing to do when running wxTED is select help->special keys. This brings up a list of all the key commands.
 
 The installer also adds a PDF manual.
+
+## Installing under Ubuntu Linux
+
+[Install Wine like this](https://wiki.winehq.org/Ubuntu)
+
+Download wxTED as a Windows zip file.
+
+Extract the installer. It might look like setup_1.46.exe
+
+Right click on it and run the Wine Windows Program Loader. Then follow the installer instructions.
+
