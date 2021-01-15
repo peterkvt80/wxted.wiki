@@ -2,8 +2,12 @@ Notes as I go along
 
 * Install Codeblocks.
 * Check out the source code: git clone https://github.com/peterkvt80/wxted.git
-* Go to Settings and select g++ with C++11 + GNU extensions, Target x86_64, -Og, Wall
-* Get wxwidgets from source and install as per the web site. https://wiki.wxwidgets.org/Compiling_and_getting_started 1997  git checkout https://github.com/peterkvt80/wxted.git
+* Go to Project->Build Options and click on wxTED
+* Select Compiler settings -> Other compiler options and enter this complete with backticks: `wx-config --cflags`
+* Select Linker settings --> Other linker options and enter this complete with backticks: `wx-config --libs`
+* Select Search directories and clear everything from all the lists.
+* Select Custom variables and clear them all.
+* Get wxwidgets from source and install as per the web site. https://wiki.wxwidgets.org/Compiling_and_getting_started 1997  
 
 * 1998  git clone https://github.com/peterkvt80/wxted.git
 * 1999  gcc --version
@@ -36,12 +40,7 @@ How do you know if it is installed? Plugins->Manage plugins should have wxSmith 
 
  * Project->Build Settings:
 
-Tell codeblocks where wxwidgets is. You MUST include the backticks!
-
-Project->Build Options->Compiler->Other Options add `wx-config --cflags` in there
-
-Project->Build Options->Linker->Other Options add `wx-config --libs` in there
-
-Maybe get rid of pthreads/mthreads in compiler/linker options?
-
-wx/msw?
+Some of the features do not work. Look for __WXMSW__ define for windows features only.
+* FTP is not available because there is no network wininet.
+* Many special keys do not work. Not sure why
+* Launch to edit.tf/zxnet are not possible yet because Shell is different
