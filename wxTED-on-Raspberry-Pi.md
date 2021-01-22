@@ -45,9 +45,13 @@ Find teletext2.ttf and teletext4.ttf and install them by copying them to ~/.font
 `cp ~/wxted/font/*.ttf .`
 
 # Running wxTED
-Just press build (gear icon) to build the project.
+Run Codeblocks
+
+Load the project, wxted.cbp
+
+Press build (gear icon) to build the project.
 
 Then press run.
 
 If Console mode is left on you'll see a console pop up with messages
-To hide this go to Project->Properties->Build Targets and select "GUI application" instead of "Console Application"
+To hide this in future, go to Project->Properties->Build Targets and select "GUI application" instead of "Console Application"
