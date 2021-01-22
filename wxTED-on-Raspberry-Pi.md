@@ -39,6 +39,7 @@ Go to the download location.
  `git clone https://github.com/peterkvt80/wxted.git`
 
  `cd wxted`
+## Install required fonts
 
 Find teletext2.ttf and teletext4.ttf and install them by copying them to ~/.fonts
 
@@ -49,6 +50,9 @@ Find teletext2.ttf and teletext4.ttf and install them by copying them to ~/.font
 `cd .fonts`
 
 `cp ~/wxted/font/*.ttf .`
+
+## Install templates
+Copy the Templates folder from wxtED to wxted/bin/Release. The Templates folder should be in the same folder as the wxTED executable binary.
 
 # Running wxTED
 Run Codeblocks
