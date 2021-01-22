@@ -6,6 +6,12 @@ It is possible to develop and run wxTED on a Raspberry Pi. There is no installer
 
 `sudo apt install libwxsmithlib0`
 
+`wget http://ftp.de.debian.org/debian/pool/main/h/hunspell/libhunspell-1.4-0_1.4.1-2+b2_armhf.deb`
+
+`sudo dpkg -i libhunspell-1.4-0_1.4.1-2 + b2_armhf.deb`
+
+`sudo apt install codeblocks-contrib`
+
 ### Install wxWidgets
 Instructions at [wxWidgets](https://wiki.wxwidgets.org/Install)
 Go to the download location.
