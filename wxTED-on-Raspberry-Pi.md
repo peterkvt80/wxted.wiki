@@ -65,3 +65,5 @@ Then press run.
 
 If Console mode is left on you'll see a console pop up with messages
 To hide this in future, go to Project->Properties->Build Targets and select "GUI application" instead of "Console Application"
+
+For convenience, you can copy the Release folder and put it somewhere handy so you can run it without having to load the project and compile it each time.
