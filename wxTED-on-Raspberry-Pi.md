@@ -22,7 +22,7 @@ Go to the download location.
 
 `sudo make install`
 
-... and after a long time test the install with this command, which should return libraries
+... and after a long time test the install with this command, which should return the libraries
 
 `wx-config --libs`
 
@@ -33,3 +33,21 @@ Go to the download location.
  `git clone https://github.com/peterkvt80/wxted.git`
 
  `cd wxted`
+
+Find teletext2.ttf and teletext4.ttf and install them by copying them to ~/.fonts
+
+`cd ~`
+
+`mkdir .fonts`
+
+`cd .fonts`
+
+`cp ~/wxted/font/*.ttf .`
+
+# Running wxTED
+Just press build (gear icon) to build the project.
+
+Then press run.
+
+If Console mode is left on you'll see a console pop up with messages
+To hide this go to Project->Properties->Build Targets and select "GUI application" instead of "Console Application"
