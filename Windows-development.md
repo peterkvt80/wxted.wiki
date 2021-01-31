@@ -3,17 +3,27 @@ Install CodeBlocks as per the [setup guide](https://wiki.wxwidgets.org/CodeBlock
 # Installing wxTED
 Clone the source code and these things will need to be changed:
 
-In Project->Project Build Options click on wxTED. (Not the debug or release, but the parent.)
+In Project->Project Build Options there are many things to be set.
 
-Compiler Settings-> #defines set these options (These should be on four lines. Haven't mastered GitHub yet)
+Compiler settings -> Other compiler options
+wxTED: `--pipe`  `--mthreads`
+
+You may see `wx-config --cflags` but this is for Linux and can be ignored.
+
+Compiler Settings->Search Directories
+wxTED:E:\dev\wxwidgets\wxWidgets-3.0.5\include
+Debug: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
+Release: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
+
+Compiler Settings-> #defines set these options for wxTED (These should be on four lines. Haven't mastered GitHub yet)
 `__GNUWIN32__
 __WXMSW__
 WXUSINGDLL
 wxUSE_UNICODE`
 
-Other compiler options `-pipe
--mthreads`
 
-You may see `wx-config --cflags` but this is for Linux and can be ignored.
 
 Under Linker settings->Lin libraries enter `libwxmsw30u.a`. This should be the name of the dll in your wxwidgets lib->gcc_dll folder.
+
+
+
