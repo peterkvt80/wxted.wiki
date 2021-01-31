@@ -23,7 +23,16 @@ wxUSE_UNICODE`
 
 
 
-Under Linker settings->Lin libraries enter `libwxmsw30u.a`. This should be the name of the dll in your wxwidgets lib->gcc_dll folder.
+Under Linker settings->Link libraries enter `libwxmsw30u.a`. This should be the name of the dll in your wxwidgets lib->gcc_dll folder.
+
+wxTED: Other linker options : --mthreads
+Debug: `libwxmsw30u.a`
+Release: `libwxmsw30u.a`
+
+Under Search Directories
+wxTED: E:\dev\wxwidgets\wxWidgets-3.0.5\include
+Debug: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
+Release: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
 
 
 
