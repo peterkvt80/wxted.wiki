@@ -44,3 +44,5 @@ Some of the features do not work. Look for __WXMSW__ define for windows features
 * FTP is not available because there is no network wininet.
 * Many special keys do not work. Not sure why
 * Launch to edit.tf/zxnet are not possible yet because Shell is different
+
+Sadly, the symbol picker dialog doesn't work on Ubuntu. Comment out all references to SymbolPickerDialog1 so that you don't get link errors.
