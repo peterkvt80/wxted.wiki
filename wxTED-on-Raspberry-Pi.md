@@ -24,7 +24,7 @@ Go to the download location.
 
 `cd gtk_build/`
 
-`./configure`
+`../configure`
 
 `sudo make install`
 
