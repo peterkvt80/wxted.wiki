@@ -7,19 +7,18 @@ Notes as I go along
 * Select Linker settings --> Other linker options and enter this complete with backticks: `wx-config --libs`
 * Select Search directories and clear everything from all the lists.
 * Select Custom variables and clear them all.
-* Get wxwidgets from source and install as per the web site. https://wiki.wxwidgets.org/Compiling_and_getting_started 1997  
+* Get wxwidgets from source and install as per the web site. https://wiki.wxwidgets.org/Compiling_and_getting_started  
 
-* 1998  git clone https://github.com/peterkvt80/wxted.git
-* 1999  gcc --version
-* 2000  sudo apt install build-essential
-* 2001  sudo apt install libgtk2.0-dev   
-* 2002  cd wxWidgets-3.0.5/
-* 2003  mkdir gtk-build
-* 2004  cd gtk-build/
-* 2005  ../configure --with-contrib-plugins=all
-* 2006  make -j3
-* 2007  sudo make install
-
+* git clone https://github.com/peterkvt80/wxted.git
+* gcc --version
+* sudo apt install build-essential
+* sudo apt install libgtk2.0-dev   
+* cd wxWidgets-3.0.5/
+* mkdir gtk-build
+* cd gtk-build/
+* ../configure --with-contrib-plugins=all
+* make -j3
+* sudo make install
 
 
 
