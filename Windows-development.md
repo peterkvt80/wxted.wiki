@@ -54,4 +54,5 @@ wxTED: E:\dev\wxwidgets\wxWidgets-3.0.5\include
 Debug: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
 Release: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
 
+Make sure that under Build Options->Compiler options that `static libgcc` and `static libstdc++` are checked.
 
