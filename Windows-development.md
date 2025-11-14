@@ -56,3 +56,5 @@ Release: E:\dev\wxwidgets\wxWidgets-3.0.5\lib\gcc_dll\mswu
 
 Make sure that under Build Options->Compiler options that `static libgcc` and `static libstdc++` are checked.
 
+If it can't find wx\setup.h then it will be in wx\msw\setup.h. Copy the setup.h to the correct location and then edit values that you might want like UNICODE 1.
+
