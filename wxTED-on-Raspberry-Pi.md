@@ -1,5 +1,5 @@
 # Introduction
-It is possible to develop and run wxTED on a Raspberry Pi. There is no installer so if you'd like to submit it to Flatpack that would be great. In the meantime, here is how to load and run it on a Pi. A Pi4 would be a great idea as the development environment is a bit heavy.
+It is possible to run wxTED on Linux such as Ubuntu or a Raspberry Pi OS. If that is all you want to do then follow the instructions in the README. This is how to load the development system that I use. It includes wxSmith which automates a lot of the GUI writing.
 ## Development
 ### Install codeblocks and wxsmith
 `sudo apt install codeblocks`
